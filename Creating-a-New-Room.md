@@ -4,7 +4,7 @@ In the [Element](https://element.io) app:
 
 1. Click the `+` next to "Rooms" in the sidebar and click "Create new room"
 2. Give the room a name
-3. If you want anyone to be able to join, toggle to make it public and give it a room address (e.g. `#my-new-room:matrix.joshmock.com`)
+3. If you want anyone to be able to join, toggle to make it public, but don't give it a room address (e.g. `#my-new-room:matrix.joshmock.com`)
 4. Click "Create Room"
 
 ## After creating a room
